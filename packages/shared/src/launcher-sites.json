@@ -1,0 +1,212 @@
+[
+  {
+    "siteId": "naver_kr",
+    "siteName": "Naver",
+    "region": "KR",
+    "countryName": "South Korea",
+    "language": "ko",
+    "engine": "naver",
+    "translationGroupKey": "ko",
+    "searchUrlTemplate": "https://search.naver.com/search.naver?query={query}"
+  },
+  {
+    "siteId": "yahoo_jp",
+    "siteName": "Yahoo! JAPAN",
+    "region": "JP",
+    "countryName": "Japan",
+    "language": "ja",
+    "engine": "yahoo",
+    "translationGroupKey": "ja",
+    "searchUrlTemplate": "https://search.yahoo.co.jp/search?p={query}"
+  },
+  {
+    "siteId": "baidu_cn",
+    "siteName": "Baidu",
+    "region": "CN",
+    "countryName": "China",
+    "language": "zh-CN",
+    "engine": "baidu",
+    "translationGroupKey": "zh_cn",
+    "searchUrlTemplate": "https://www.baidu.com/s?wd={query}"
+  },
+  {
+    "siteId": "yahoo_kimo_tw",
+    "siteName": "Yahoo! Kimo",
+    "region": "TW",
+    "countryName": "Taiwan",
+    "language": "zh-TW",
+    "engine": "yahoo",
+    "translationGroupKey": "zh_tw",
+    "searchUrlTemplate": "https://tw.search.yahoo.com/search?p={query}"
+  },
+  {
+    "siteId": "walla_il",
+    "siteName": "Walla!",
+    "region": "IL",
+    "countryName": "Israel",
+    "language": "he",
+    "engine": "walla",
+    "translationGroupKey": "he",
+    "searchUrlTemplate": "https://search.walla.co.il/?q={query}"
+  },
+  {
+    "siteId": "google_in",
+    "siteName": "Google India",
+    "region": "IN",
+    "countryName": "India",
+    "language": "hi",
+    "engine": "google",
+    "translationGroupKey": "hi",
+    "searchUrlTemplate": "https://www.google.co.in/search?q={query}&hl=hi&gl=in"
+  },
+  {
+    "siteId": "google_br",
+    "siteName": "Google Brazil",
+    "region": "BR",
+    "countryName": "Brazil",
+    "language": "pt-BR",
+    "engine": "google",
+    "translationGroupKey": "pt_br",
+    "searchUrlTemplate": "https://www.google.com.br/search?q={query}&hl=pt-BR&gl=br"
+  },
+  {
+    "siteId": "google_id",
+    "siteName": "Google Indonesia",
+    "region": "ID",
+    "countryName": "Indonesia",
+    "language": "id",
+    "engine": "google",
+    "translationGroupKey": "id",
+    "searchUrlTemplate": "https://www.google.co.id/search?q={query}&hl=id&gl=id"
+  },
+  {
+    "siteId": "petal_ae",
+    "siteName": "Petal Search UAE",
+    "region": "AE",
+    "countryName": "United Arab Emirates",
+    "language": "ar",
+    "engine": "petal",
+    "translationGroupKey": "ar",
+    "searchUrlTemplate": "https://search.petalsearch.com/search?query={query}"
+  },
+  {
+    "siteId": "yandex_ru",
+    "siteName": "Yandex",
+    "region": "RU",
+    "countryName": "Russia",
+    "language": "ru",
+    "engine": "yandex",
+    "translationGroupKey": "ru",
+    "searchUrlTemplate": "https://yandex.ru/search/?text={query}"
+  },
+  {
+    "siteId": "google_us",
+    "siteName": "Google USA",
+    "region": "US",
+    "countryName": "United States",
+    "language": "en",
+    "engine": "google",
+    "translationGroupKey": "en",
+    "searchUrlTemplate": "https://www.google.com/search?q={query}&hl=en&gl=us"
+  },
+  {
+    "siteId": "coccoc_vn",
+    "siteName": "CocCoc",
+    "region": "VN",
+    "countryName": "Vietnam",
+    "language": "vi",
+    "engine": "coccoc",
+    "translationGroupKey": "vi",
+    "searchUrlTemplate": "https://coccoc.com/search?query={query}"
+  },
+  {
+    "siteId": "parsijoo_ir",
+    "siteName": "Parsijoo",
+    "region": "IR",
+    "countryName": "Iran",
+    "language": "fa",
+    "engine": "parsijoo",
+    "translationGroupKey": "fa",
+    "searchUrlTemplate": "https://www.parsijoo.ir/web?q={query}"
+  },
+  {
+    "siteId": "swisscows_ch",
+    "siteName": "Swisscows",
+    "region": "CH",
+    "countryName": "Switzerland",
+    "language": "de",
+    "engine": "swisscows",
+    "translationGroupKey": "de",
+    "searchUrlTemplate": "https://swisscows.com/web?query={query}"
+  },
+  {
+    "siteId": "qwant_fr",
+    "siteName": "Qwant",
+    "region": "FR",
+    "countryName": "France",
+    "language": "fr",
+    "engine": "qwant",
+    "translationGroupKey": "fr",
+    "searchUrlTemplate": "https://www.qwant.com/?q={query}&locale=fr_FR"
+  },
+  {
+    "siteId": "mojeek_uk",
+    "siteName": "Mojeek",
+    "region": "UK",
+    "countryName": "United Kingdom",
+    "language": "en",
+    "engine": "mojeek",
+    "translationGroupKey": "en",
+    "searchUrlTemplate": "https://www.mojeek.com/search?q={query}"
+  },
+  {
+    "siteId": "seznam_cz",
+    "siteName": "Seznam",
+    "region": "CZ",
+    "countryName": "Czech Republic",
+    "language": "cs",
+    "engine": "seznam",
+    "translationGroupKey": "cs",
+    "searchUrlTemplate": "https://search.seznam.cz/?q={query}"
+  },
+  {
+    "siteId": "yaani_tr",
+    "siteName": "Yaani",
+    "region": "TR",
+    "countryName": "Turkey",
+    "language": "tr",
+    "engine": "yaani",
+    "translationGroupKey": "tr",
+    "searchUrlTemplate": "https://www.yaani.com/tr/search?query={query}"
+  },
+  {
+    "siteId": "ecosia_global",
+    "siteName": "Ecosia",
+    "region": "GLOBAL",
+    "countryName": "Global",
+    "language": "en",
+    "engine": "ecosia",
+    "translationGroupKey": "en",
+    "searchUrlTemplate": "https://www.ecosia.org/search?q={query}"
+  },
+  {
+    "siteId": "duckduckgo_global",
+    "siteName": "DuckDuckGo",
+    "region": "GLOBAL",
+    "countryName": "Global",
+    "language": "en",
+    "engine": "duckduckgo",
+    "translationGroupKey": "en",
+    "searchUrlTemplate": "https://duckduckgo.com/?q={query}"
+  },
+  {
+    "siteId": "perplexity_global",
+    "siteName": "Perplexity",
+    "region": "GLOBAL",
+    "countryName": "Global",
+    "language": "en",
+    "engine": "perplexity",
+    "translationGroupKey": "en",
+    "searchUrlTemplate": "https://www.perplexity.ai/search?q={query}"
+  }
+]

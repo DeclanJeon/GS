@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Search Platform Launcher MVP</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="simple-shell">
+      <section class="simple-launcher">
+        <p class="simple-brand">Global Search Platform</p>
+        <h1 class="simple-title">Global Search</h1>
+
+        <form id="searchForm" class="simple-search-form">
+          <div class="simple-search-bar" role="search">
+            <input
+              id="queryInput"
+              class="simple-search-input"
+              value="wireless earbuds"
+              placeholder="Search products, trends, keywords..."
+              aria-label="Search query"
+            />
+          </div>
+          <div class="simple-search-actions">
+            <button id="launchButton" class="simple-search-button" type="submit">Search</button>
+          </div>
+        </form>
+
+        <div class="simple-selected-sites">
+          <span id="selectedSiteLabel" class="simple-targets-label">Selected sites</span>
+          <div id="selectedSiteList" class="simple-selected-list"></div>
+        </div>
+
+        <p id="statusText" class="simple-status">
+          Target country sites are shown below. Search will translate the query and open each local site directly.
+        </p>
+
+        <div class="simple-targets">
+          <button
+            id="sitePickerToggle"
+            class="simple-targets-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="sitePickerPanel"
+          >
+            <span id="targetSiteLabel" class="simple-targets-label">More sites</span>
+            <span id="sitePickerToggleText" class="simple-targets-toggle-text">Show</span>
+          </button>
+          <div id="sitePickerPanel" class="simple-target-panel" hidden>
+            <div id="targetSiteList" class="simple-target-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

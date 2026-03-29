@@ -1,0 +1,19 @@
+{
+  "name": "global-search-platform",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "node launcher-server.js",
+    "dev": "node launcher-server.js",
+    "dev:web": "npm --workspace @gsp/web run dev",
+    "dev:api": "npm --workspace @gsp/api run start:dev",
+    "build:web": "npm --workspace @gsp/web run build",
+    "build:api": "npm --workspace @gsp/api run build",
+    "lint:web": "npm --workspace @gsp/web run lint",
+    "lint:api": "npm --workspace @gsp/api run lint"
+  }
+}
